@@ -1,0 +1,51 @@
+menu-title: "&8Меню стакование зелей"
+rows: 6
+stack-slot: [10-16,19-25,28-34,37-43]
+allowed-materials:
+  - POTION
+  - SPLASH_POTION
+  - LINGERING_POTION
+cost-per-potion: 1000
+max-stack: 16
+sounds:
+  not-enough-items-sound: BLOCK_NOTE_BLOCK_BASS
+  invalid-items-sound: BLOCK_NOTE_BLOCK_BASS
+  invalid-potions-sound: BLOCK_ANVIL_LAND
+  success-sound: ENTITY_PLAYER_LEVELUP
+  not-enough-money-sound: BLOCK_NOTE_BLOCK_BASS
+messages:
+  not-enough-items: "&#5AD0FFP&#5ACBFFe&#5AC6FFn&#5AC0FFS&#5ABBFFt&#5AB6FFa&#5AB1FFc&#5AABFFk&#5AA6FFe&#5AA1FFr &7» &fПоложите минимум &c2 зелья &fдля стакования"
+  invalid-items: "&#5AD0FFP&#5ACBFFe&#5AC6FFn&#5AC0FFS&#5ABBFFt&#5AB6FFa&#5AB1FFc&#5AABFFk&#5AA6FFe&#5AA1FFr &7» &fМожно класть только &cзелья!"
+  invalid-potions: "&#5AD0FFP&#5ACBFFe&#5AC6FFn&#5AC0FFS&#5ABBFFt&#5AB6FFa&#5AB1FFc&#5AABFFk&#5AA6FFe&#5AA1FFr &7» &fНельзя стакать &cразные &fзелья!"
+  not-enough-money: "&#5AD0FFP&#5ACBFFe&#5AC6FFn&#5AC0FFS&#5ABBFFt&#5AB6FFa&#5AB1FFc&#5AABFFk&#5AA6FFe&#5AA1FFr &7» &fУ вас &cнедостаточно &fденег (Баланс: &a$%balance%&f). Стоимость: &a${cost}"
+  success: "&#5AD0FFP&#5ACBFFe&#5AC6FFn&#5AC0FFS&#5ABBFFt&#5AB6FFa&#5AB1FFc&#5AABFFk&#5AA6FFe&#5AA1FFr &7» &fУспешно стаковано &a{amount} зелей &fза &a${cost}."
+menu:
+  items:
+    confirm-stack:
+      material: BREWING_STAND
+      slot: 4
+      displayname: "&f"
+      lore:
+        - " &#5AD0FF&n▌&r  &fСтакирование &#5AD0FFЗелей"
+        - " &#5ACAFF&n▌&r"
+        - " &#5AC4FF&n▌&r  &fЗдесь вы можете стакнуть        &F"
+        - " &#5ABEFF&n▌&r  &fзелья любово вида зелей."
+        - " &#5AB9FF&n▌&r  &fМаксимальный стак зелей &#5ACAFF%max-stack%"
+        - " &#5AB3FF&n▌&r"
+        - " &#5AA7FF&n▌&r  &fСтоимость за стакирование зелей: &a${cost}"
+        - " &#5AA7FF&n▌&r  &fВаш баланс: &a$%balance%"
+        - " &#5AA7FF&n▌&r"
+        - " &#5AA1FF▌&r  &fНажмите, &#5ACAFFЛКМ&F чтобы &#5ACAFFстакнуть зелье"
+        - ""
+      action:
+        - "stack"
+    glass:
+      material: LIGHT_BLUE_STAINED_GLASS_PANE
+      slots: [0-3,5-8,9,18,27,36,45-48,50-53,45,35,26,17,44]
+      displayname: "&#5AD0FFP&#5ACDFFe&#5ACAFFn&#5AC7FFS&#5AC3FFt&#5AC0FFa&#5ABDFFc&#5ABAFFk&#5AB7FFe&#5AB4FFr&#5AB1FFP&#5AAEFFo&#5AAAFFt&#5AA7FFi&#5AA4FFo&#5AA1FFn"
+    close:
+      material: STONE_BUTTON
+      slot: 49
+      displayname: "&cЗакрыть"
+      action:
+        - "close-menu"

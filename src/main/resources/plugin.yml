@@ -1,0 +1,12 @@
+name: PenPotionStacker
+version: '1.0'
+main: com.penguinas.com.penpotionstacker.PenPotionStacker
+api-version: '1.16'
+depend: [Vault]
+commands:
+  penstacker:
+    usage: /penstacker reload
+    permission: penstacker.reload
+    permission-message: "&cУ вас нет прав для этой команды."
+  stacker:
+    usage: /stacker
