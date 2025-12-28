@@ -1,4 +1,4 @@
-menu-title: "&8Меню стакование зелей"
+menu-title: "&8Меню стакованье зелей"
 rows: 6
 stack-slot: [10-16,19-25,28-34,37-43]
 allowed-materials:
@@ -48,4 +48,5 @@ menu:
       slot: 49
       displayname: "&cЗакрыть"
       action:
+
         - "close-menu"
